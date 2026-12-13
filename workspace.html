@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace | Nama</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/workspace.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Nama home">
+            <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
+            <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
+        </a>
+        <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+    </div>
+</header>
+<main class="container">
+    <p class="eyebrow"><a href="courses.html">Courses</a> / LEARNING WORKSPACE</p>
+    <h1 id="courseTitle"></h1>
+    <div class="workspace">
+        <aside class="panel sidebar">
+            <h2>Course content</h2>
+            <p id="progressText" class="muted"></p>
+            <div class="progress-track"><div id="progressBar"></div></div>
+            <div id="lessonList"></div>
+        </aside>
+        <section class="panel lesson-area">
+            <p id="lessonNumber" class="eyebrow"></p>
+            <h2 id="lessonTitle"></h2>
+            <div class="tabs" aria-label="Lesson resources">
+                <button type="button" id="videoTab">Video</button>
+                <button type="button" id="pdfTab">PDF notes</button>
+                <button type="button" id="notesTab">My notes</button>
+            </div>
+            <section id="videoPanel">
+                <iframe id="lectureVideo" referrerpolicy="strict-origin-when-cross-origin" title="Educational YouTube video" width="640" height="360" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                <p class="muted">Video by <span id="creator"></span> &middot; <a id="youtubeLink" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+            </section>
+            <section id="pdfPanel" hidden>
+                <p><a id="pdfLink" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a></p>
+                <embed id="lecturePDF" type="application/pdf" width="100%" height="600" title="Lesson PDF notes">
+            </section>
+            <section id="notesPanel" hidden>
+                <label for="personalNotes">Your notes for this lesson</label>
+                <textarea id="personalNotes" rows="7" placeholder="Write what you learned..."></textarea>
+                <p class="muted"><span id="characterCount">0</span> characters &middot; Notes last until you leave or reload this page.</p>
+            </section>
+            <section class="summary"><h3>Key takeaways</h3><ul id="keyPoints"></ul><h3>Practice</h3><p id="practice"></p></section>
+            <div class="lesson-actions">
+                <button id="previousButton" class="secondary" type="button">&larr; Previous</button>
+                <button id="completeButton" type="button">Mark complete</button>
+                <button id="nextButton" class="secondary" type="button">Next &rarr;</button>
+            </div>
+            <p class="muted small">Progress is session-only. Use Alt + left/right arrow to navigate outside form fields.</p>
+        </section>
+    </div>
+</main>
+<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/main.js"></script>
+<script src="js/data.js"></script>
+<script src="js/workspace.js"></script>
+</body></html>
