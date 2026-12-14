@@ -1,4 +1,4 @@
-// State is kept in ordinary variables and arrays for the current page session.
+// Arrays hold the current course state; browser storage preserves it across pages.
 var selectedCourse;
 var currentLesson = 0;
 var completed = [];
@@ -19,11 +19,14 @@ function selectCourse() {
     completed = [];
     notes = [];
     for (var j = 0; j < selectedCourse.lessons.length; j++) {
-        completed[j] = false;
-        notes[j] = "";
+        completed[j] = readStudy(lessonKey(selectedCourse.id, j, "complete"), false);
+        notes[j] = readStudy(lessonKey(selectedCourse.id, j, "note"), "");
     }
     document.getElementById("courseTitle").textContent = selectedCourse.title;
-    showLesson(0);
+    document.getElementById("courseQuizLink").href = "quiz.html#" + selectedCourse.id;
+    var resume = readStudy(selectedCourse.id + ".lastLesson", 0);
+    if (resume < 0 || resume >= selectedCourse.lessons.length) resume = 0;
+    showLesson(resume);
 }
 
 function registerLessonButton(button, index) {
@@ -52,6 +55,8 @@ function showLesson(index) {
     if (index < 0 || index >= selectedCourse.lessons.length)
         return;
     currentLesson = index;
+    writeStudy("lastCourse", selectedCourse.id);
+    writeStudy(selectedCourse.id + ".lastLesson", index);
     var lesson = selectedCourse.lessons[index];
     document.getElementById("lessonNumber").textContent = "LESSON " + (index + 1) + " OF " + selectedCourse.lessons.length;
     document.getElementById("lessonTitle").textContent = lesson.title;
@@ -106,6 +111,7 @@ function renderProgress() {
 
 function saveNote() {
     notes[currentLesson] = document.getElementById("personalNotes").value;
+    writeStudy(lessonKey(selectedCourse.id, currentLesson, "note"), notes[currentLesson]);
     document.getElementById("characterCount").textContent = notes[currentLesson].length;
 }
 
@@ -117,6 +123,7 @@ function initWorkspace() {
     document.getElementById("nextButton").addEventListener("click", function () { showLesson(currentLesson + 1); });
     document.getElementById("completeButton").addEventListener("click", function () {
         completed[currentLesson] = !completed[currentLesson];
+        writeStudy(lessonKey(selectedCourse.id, currentLesson, "complete"), completed[currentLesson]);
         renderProgress();
     });
     document.getElementById("personalNotes").addEventListener("input", saveNote, false);

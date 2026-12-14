@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Focus timer | Nama</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pomodoro.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Nama home">
+            <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
+            <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
+        </a>
+        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html" aria-current="page">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+    </div>
+</header>
+<main class="container focus-page">
+    <p class="eyebrow"><a href="dashboard.html">Dashboard</a> / FOCUS TIMER</p>
+    <h1>Focus on what matters.</h1><p class="muted">One session at a time. Take a break, then return to your studies.</p>
+    <section class="panel timer-card" aria-label="Pomodoro timer">
+        <div class="timer-modes" aria-label="Timer mode">
+            <button type="button" id="focusMode" class="mode active" aria-pressed="true">Pomodoro</button>
+            <button type="button" id="shortMode" class="mode" aria-pressed="false">Short break</button>
+            <button type="button" id="longMode" class="mode" aria-pressed="false">Long break</button>
+        </div>
+        <p class="timer-label" id="timerLabel">FOCUS SESSION</p>
+        <div id="timerDisplay" role="timer" aria-label="Time remaining">25:00</div>
+        <div class="timer-track"><div id="timerBar"></div></div>
+        <div class="timer-actions"><button id="startTimer" type="button">Start</button><button id="resetTimer" type="button" class="secondary">Reset</button></div>
+        <p id="timerStatus" role="status">Ready to focus.</p>
+        <label class="tick-setting"><input type="checkbox" id="tickEnabled" checked> Ticking sound while running</label>
+        <button type="button" class="secondary" id="enableTimerSound">Enable sound</button>
+    </section>
+    <section class="panel focus-counts" aria-label="Session counters">
+        <div><p>Completed sessions</p><strong id="sessionCount">0</strong></div>
+        <div><p>Focus minutes</p><strong id="focusMinutes">0</strong></div>
+        <div><p>Next focus session</p><strong id="nextSession">#1</strong></div>
+        <p id="roundMessage" class="muted"></p>
+    </section>
+    <p class="muted small" id="timerNotice">Your timer follows you around Nama. Only completed focus sessions count. Sound may need enabling after a page change; keep a Nama page open for the alarm.</p>
+    <a href="dashboard.html">&larr; Back to dashboard</a>
+</main>
+<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/storage.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pomodoro.js"></script>
+</body>
+</html>

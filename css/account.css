@@ -1,0 +1,10 @@
+.account-page { max-width: 560px; }
+.account-card { padding: 30px; }
+.account-card label { display: block; margin-top: 14px; }
+.account-card input { display: block; width: 100%; margin: 5px 0 12px; }
+.account-card button { margin: 6px 4px 6px 0; }
+.demo-note { padding: 12px 14px; border-left: 3px solid #0F766E; background: #F0FDFA; font-size: 13px; color: #115E59; }
+.dark .demo-note { background: #134E4A; color: #CCFBF1; }
+.field-help { min-height: 22px; font-size: 13px; color: #0F766E; }
+.dark .field-help { color: #99F6E4; }
+.profile-avatar { width: 64px; height: 64px; border-radius: 50%; background: #0F766E; color: white; font-size: 26px; font-weight: bold; text-align: center; line-height: 64px; margin-bottom: 15px; }

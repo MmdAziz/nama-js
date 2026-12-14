@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice quizzes | Nama</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Nama home">
+            <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
+            <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
+        </a>
+        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html" aria-current="page">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+    </div>
+</header>
+<main class="container quiz-page">
+    <p class="eyebrow">PRACTICE &amp; ASSESSMENT</p>
+    <h1>Test your knowledge</h1>
+    <p class="muted">Practice at your own pace. Review your answers and try again whenever you like.</p>
+    <section class="panel quiz-overview">
+        <label for="quizCourse">Choose a course</label>
+        <select id="quizCourse"></select>
+        <p id="quizDescription" class="muted"></p>
+        <a id="backToCourse" href="courses.html">Open learning workspace &rarr;</a>
+    </section>
+    <section class="panel quiz-body" aria-labelledby="quizTitle">
+        <p class="eyebrow">KNOWLEDGE CHECK</p>
+        <h2 id="quizTitle"></h2>
+        <p id="answerProgress" aria-live="polite" class="muted"></p>
+        <div class="quiz-track"><div id="quizProgress"></div></div>
+        <form id="quizForm">
+            <div id="questionList"></div>
+            <p id="quizMessage" role="status" class="quiz-message"></p>
+            <button id="submitQuiz" type="submit">Submit answers</button>
+            <button id="resetQuiz" class="secondary" type="reset">Reset quiz</button>
+        </form>
+    </section>
+    <section id="resultPanel" class="panel" hidden aria-labelledby="resultsTitle">
+        <p class="eyebrow">QUIZ RESULTS</p>
+        <h2 id="resultsTitle" tabindex="-1">Your results</h2>
+        <div class="score-summary">
+            <div class="score-number" id="scorePercent"></div>
+            <p id="scoreText"></p>
+            <p id="scoreFeedback"></p>
+        </div>
+        <h3>Answer review</h3>
+        <div class="table-wrap">
+            <table class="results-table">
+                <thead><tr><th scope="col">Question</th><th scope="col">Your answer</th><th scope="col">Correct answer</th><th scope="col">Result</th></tr></thead>
+                <tbody id="resultRows"></tbody>
+            </table>
+        </div>
+        <h3>Explanations</h3>
+        <ol id="explanationList"></ol>
+        <button id="retryQuiz" type="button">Try again</button>
+        <a class="button secondary" id="reviewCourse" href="courses.html">Review lessons</a>
+    </section>
+    <p class="muted small">Practice results are for self-assessment. Your latest score and best score are saved on this browser when storage is available.</p>
+</main>
+<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/storage.js"></script>
+<script src="js/main.js"></script>
+<script src="js/data.js"></script>
+<script src="js/quiz-data.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/pomodoro.js"></script>
+</body>
+</html>

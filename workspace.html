@@ -14,7 +14,7 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container">
@@ -26,6 +26,8 @@
             <p id="progressText" class="muted"></p>
             <div class="progress-track"><div id="progressBar"></div></div>
             <div id="lessonList"></div>
+            <p><a id="courseQuizLink" class="button" href="quiz.html" target="_blank" rel="noopener">Practice quiz &rarr;</a></p>
+            <p class="muted small">Practice without leaving this lesson.</p>
         </aside>
         <section class="panel lesson-area">
             <p id="lessonNumber" class="eyebrow"></p>
@@ -46,7 +48,7 @@
             <section id="notesPanel" hidden>
                 <label for="personalNotes">Your notes for this lesson</label>
                 <textarea id="personalNotes" rows="7" placeholder="Write what you learned..."></textarea>
-                <p class="muted"><span id="characterCount">0</span> characters &middot; Notes last until you leave or reload this page.</p>
+                <p class="muted"><span id="characterCount">0</span> characters &middot; Notes are saved in this browser when storage is available.</p>
             </section>
             <section class="summary"><h3>Key takeaways</h3><ul id="keyPoints"></ul><h3>Practice</h3><p id="practice"></p></section>
             <div class="lesson-actions">
@@ -54,12 +56,14 @@
                 <button id="completeButton" type="button">Mark complete</button>
                 <button id="nextButton" class="secondary" type="button">Next &rarr;</button>
             </div>
-            <p class="muted small">Progress is session-only. Use Alt + left/right arrow to navigate outside form fields.</p>
+            <p class="muted small">Progress is saved in this browser when storage is available. Use Alt + left/right arrow to navigate outside form fields.</p>
         </section>
     </div>
 </main>
 <footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/storage.js"></script>
 <script src="js/main.js"></script>
 <script src="js/data.js"></script>
 <script src="js/workspace.js"></script>
+<script src="js/pomodoro.js"></script>
 </body></html>

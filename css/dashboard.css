@@ -1,0 +1,16 @@
+.dashboard-hero { padding: 34px; background: linear-gradient(115deg,#0F172A,#134E4A); }
+.dashboard-hero h1 { font-size: 36px; }
+.stats-grid,.dashboard-courses { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+.stats-grid .panel,.dashboard-courses .panel { margin: 0; }
+.stat p { margin: 6px 0; }
+.stat strong { font-size: 32px; line-height: 1.2; display: block; margin: 12px 0; }
+.dash-track { background: #E2E8F0; height: 8px; border-radius: 8px; overflow: hidden; }
+.dash-track div { background: #0F766E; height: 100%; width: 0; transition: width .3s; }
+.section-heading { margin: 32px 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.section-heading h2 { margin: 0; }
+.dash-table-wrap { overflow-x: auto; }
+.dash-table { width: 100%; border-collapse: collapse; text-align: left; }
+.dash-table th,.dash-table td { padding: 12px; border-bottom: 1px solid #E2E8F0; }
+.dark .dash-track { background: #334155; }
+.dark .dash-table th,.dark .dash-table td { border-color: #334155; }
+@media(max-width:800px) { .stats-grid,.dashboard-courses { grid-template-columns: 1fr; } .dashboard-hero { padding: 24px; } }

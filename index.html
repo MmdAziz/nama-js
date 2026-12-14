@@ -14,7 +14,7 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container home">
@@ -23,10 +23,14 @@
         <h1>Learn at your own pace.</h1>
         <p>One workspace for lecture videos, study notes and practice. Choose a subject and start learning.</p>
         <a class="button" href="courses.html">Explore courses &rarr;</a>
+        <a class="button secondary" href="dashboard.html">My dashboard</a>
+        <a class="button secondary" href="quiz.html">Practice quizzes</a>
     </section>
-    <section class="panel"><h2>Everything in one place</h2><p>Watch educational videos, read PDF notes and track your progress as you work through each lesson.</p></section>
+    <section class="panel"><h2>Everything in one place</h2><p>Watch educational videos, read PDF notes and track your progress as you work through each lesson. Test your understanding with interactive quizzes.</p></section>
 </main>
 <footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/storage.js"></script>
 <script src="js/main.js"></script>
+<script src="js/pomodoro.js"></script>
 </body>
 </html>

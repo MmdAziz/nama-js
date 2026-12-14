@@ -1,0 +1,22 @@
+.focus-page { max-width: 760px; }
+.timer-card { text-align: center; background: #0F766E; color: white; padding: 30px; border: 0; }
+.dark .timer-card { background: #134E4A; }
+.timer-modes { margin: 0 auto 24px; }
+.timer-modes .mode { background: transparent; border: 1px solid transparent; padding: 8px 12px; margin: 2px; }
+.timer-modes .mode:hover,.timer-modes .active { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.3); }
+.timer-label { letter-spacing: 2px; font-size: 12px; font-weight: bold; opacity: .9; }
+#timerDisplay { font-size: clamp(64px,14vw,108px); font-weight: bold; line-height: 1.15; font-variant-numeric: tabular-nums; margin: 10px 0 20px; }
+.timer-track { height: 6px; background: rgba(255,255,255,.25); border-radius: 10px; overflow: hidden; max-width: 400px; margin: 0 auto 25px; }
+#timerBar { height: 100%; width: 0; background: white; transition: width .2s; }
+.timer-actions button { min-width: 110px; margin: 4px; }
+.timer-actions #startTimer { background: white; color: #0F766E; border-color: white; font-size: 18px; }
+.timer-actions #resetTimer { background: transparent; color: white; border-color: #B2DFDB; }
+.timer-card button:focus,.timer-card input:focus { outline-color: white; }
+.tick-setting { display: inline-block; font-size: 14px; font-weight: normal; }
+.tick-setting input { vertical-align: middle; }
+.focus-counts { text-align: center; }
+.focus-counts > div { display: inline-block; width: 32%; vertical-align: top; }
+.focus-counts p { margin: 5px 0; }
+.focus-counts strong { font-size: 28px; }
+#roundMessage { margin-top: 18px; font-size: 14px; }
+@media(max-width:500px) { .timer-card { padding: 18px 10px; } .timer-modes .mode { font-size: 12px; padding: 7px; } .focus-counts > div { width: 100%; margin-bottom: 14px; } }

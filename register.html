@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create account | Nama</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Nama home">
+            <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
+            <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
+        </a>
+        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+    </div>
+</header>
+<main class="container account-page"><section class="panel account-card"><p class="eyebrow">GET STARTED</p><h1>Create your profile</h1><p class="muted">Personalize your Nama learning experience.</p><p class="demo-note">Local demo only. Use a sample email rather than personal information; no passwords are collected.</p><form id="registerForm"><label for="registerName">Full name</label><input id="registerName" type="text" required maxlength="60" autocomplete="name" placeholder="Student name"><label for="registerEmail">Email address</label><input id="registerEmail" type="email" required maxlength="120" autocomplete="email" placeholder="student@example.com"><p class="field-help" id="registerHelp" aria-live="polite"></p><button type="submit">Create profile</button><button type="reset" class="secondary">Reset</button><p id="registerStatus" role="status"></p></form><p>Already registered? <a href="login.html">Sign in</a></p></section></main>
+<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<script src="js/storage.js"></script>
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+<script src="js/pomodoro.js"></script>
+</body>
+</html>
