@@ -6,6 +6,9 @@
     <title>Home | Nama</title>
     <link rel="stylesheet" href="css/style.css">
 
+    <link rel="icon" type="image/webp" href="assets/images/nama-logo.webp">
+    <link rel="stylesheet" href="css/polish.css">
+    <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 <header class="site-header">
@@ -14,23 +17,64 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container home">
-    <section class="hero">
-        <p class="eyebrow">YOUR STUDY SPACE</p>
-        <h1>Learn at your own pace.</h1>
-        <p>One workspace for lecture videos, study notes and practice. Choose a subject and start learning.</p>
-        <a class="button" href="courses.html">Explore courses &rarr;</a>
-        <a class="button secondary" href="dashboard.html">My dashboard</a>
-        <a class="button secondary" href="quiz.html">Practice quizzes</a>
+    <section class="home-hero">
+        <div class="hero-copy">
+            <p class="eyebrow hero-kicker"><span></span> YOUR PERSONAL STUDY SPACE</p>
+            <h1>Learn with purpose.<br><em>Grow at your pace.</em></h1>
+            <p class="hero-description">Bring your lectures, notes, practice quizzes and focus sessions together in one calm, organized learning space.</p>
+            <div class="hero-actions">
+                <a class="button hero-primary" href="courses.html">Explore courses &rarr;</a>
+                <a class="button hero-secondary" href="dashboard.html">My dashboard</a>
+            </div>
+            <p class="hero-footnote">Learn freely. Track your progress on this browser.</p>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-window">
+                <div class="visual-top"><span class="visual-dot"></span><strong>My learning space</strong><span class="visual-tag">NAMA</span></div>
+                <a class="visual-video" href="workspace.html#web">
+                    <span class="visual-label">WEB PROGRAMMING</span>
+                    <span class="visual-code" aria-hidden="true">&lt;/&gt;</span>
+                    <span class="visual-play" aria-hidden="true">&#9654;</span>
+                    <strong>HTML &amp; CSS</strong><small>Open a lesson</small>
+                </a>
+                <div class="visual-bottom">
+                    <a href="library.html"><span class="mini-icon">PDF</span><strong>Lecture notes</strong><small>Resource library</small></a>
+                    <a href="pomodoro.html"><span class="mini-icon timer-mini">25:00</span><strong>Focus mode</strong><small>Start a session</small></a>
+                </div>
+            </div>
+            <div class="visual-orbit orbit-one" aria-hidden="true"></div><div class="visual-orbit orbit-two" aria-hidden="true"></div>
+        </div>
     </section>
-    <section class="panel"><h2>Everything in one place</h2><p>Watch educational videos, read PDF notes and track your progress as you work through each lesson. Test your understanding with interactive quizzes.</p></section>
+    <section class="home-metrics" aria-label="Available study content">
+        <div><strong id="homeCourseCount">3</strong><span>Courses to explore</span></div>
+        <div><strong id="homeLessonCount">6</strong><span>Interactive lessons</span></div>
+        <div><strong id="homeResourceCount">12</strong><span>Learning resources</span></div>
+        <div><strong>25 min</strong><span>Focus sessions</span></div>
+    </section>
+    <section class="home-section">
+        <div class="home-section-heading"><div><p class="eyebrow">START LEARNING</p><h2>Explore your next subject</h2><p class="muted">Pick a course and learn through videos, PDFs and guided exercises.</p></div><a href="courses.html">View all courses &rarr;</a></div>
+        <div id="featuredCourses" class="home-course-grid" aria-label="Featured courses"></div>
+    </section>
+    <section class="home-section tools-section">
+        <div class="home-section-heading"><div><p class="eyebrow">BUILD YOUR STUDY ROUTINE</p><h2>More than just video lessons.</h2><p class="muted">Everything you need to learn, practice and stay focused.</p></div></div>
+        <div class="home-tools-grid">
+            <a class="tool-card" href="library.html"><span class="tool-icon" aria-hidden="true">&#9636;</span><h3>Resource library</h3><p>Find and bookmark lecture PDFs and educational videos.</p><span class="tool-link">Browse resources &rarr;</span></a>
+            <a class="tool-card" href="quiz.html"><span class="tool-icon icon-blue" aria-hidden="true">&#10003;</span><h3>Practice quizzes</h3><p>Test your knowledge with instant scores and answer explanations.</p><span class="tool-link">Take a quiz &rarr;</span></a>
+            <a class="tool-card" href="pomodoro.html"><span class="tool-icon icon-gold" aria-hidden="true">&#9719;</span><h3>Focus timer</h3><p>Stay on task with a floating Pomodoro timer and session tracking.</p><span class="tool-link">Start focusing &rarr;</span></a>
+            <a class="tool-card" href="dashboard.html"><span class="tool-icon icon-purple" aria-hidden="true">&#9638;</span><h3>Student dashboard</h3><p>See completed lessons, quiz results and your focus statistics.</p><span class="tool-link">View progress &rarr;</span></a>
+        </div>
+    </section>
+    <section class="home-cta"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Ready for your next study session?</h2><p>Create a local student profile or continue learning as a guest.</p></div><a class="button" href="register.html">Create a profile &rarr;</a></section>
 </main>
-<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><div><strong>Nama</strong><br><small>Learn with purpose. Study at your own pace.</small></div><div class="footer-links"><a href="courses.html">Courses</a><a href="library.html">Resources</a><a href="pomodoro.html">Focus</a></div><small>Web Programming course project</small></div></footer>
 <script src="js/storage.js"></script>
 <script src="js/main.js"></script>
+<script src="js/data.js"></script>
+<script src="js/home.js"></script>
 <script src="js/pomodoro.js"></script>
 </body>
 </html>

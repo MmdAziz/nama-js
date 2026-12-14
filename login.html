@@ -6,6 +6,8 @@
 <title>Sign in | Nama</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/account.css">
+    <link rel="icon" type="image/webp" href="assets/images/nama-logo.webp">
+    <link rel="stylesheet" href="css/polish.css">
 </head>
 <body>
 <header class="site-header">
@@ -14,11 +16,11 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" aria-current="page" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container account-page"><section class="panel account-card"><p class="eyebrow">WELCOME BACK</p><h1>Sign in to Nama</h1><p class="muted">Continue learning with your local student profile.</p><p class="demo-note">Course-project demo: sign in using a registered email on this browser. No password, server authentication or private account storage.</p><form id="loginForm"><label for="loginEmail">Email address</label><input type="email" id="loginEmail" required autocomplete="email" placeholder="student@example.com"><p class="field-help" id="loginHelp" aria-live="polite"></p><button type="submit">Sign in</button><button type="reset" class="secondary">Reset</button><p id="loginStatus" role="status"></p></form><p>New to Nama? <a href="register.html">Create a profile</a></p><a href="dashboard.html">Continue as guest</a></section></main>
-<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><div><strong>Nama</strong><br><small>Learn with purpose. Study at your own pace.</small></div><div class="footer-links"><a href="courses.html">Courses</a><a href="library.html">Resources</a><a href="pomodoro.html">Focus</a></div><small>Web Programming course project</small></div></footer>
 <script src="js/storage.js"></script>
 <script src="js/main.js"></script>
 <script src="js/account.js"></script>

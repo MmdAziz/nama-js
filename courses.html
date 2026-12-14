@@ -6,6 +6,8 @@
     <title>Courses | Nama</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/courses.css">
+    <link rel="icon" type="image/webp" href="assets/images/nama-logo.webp">
+    <link rel="stylesheet" href="css/polish.css">
 </head>
 <body>
 <header class="site-header">
@@ -14,7 +16,7 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html" aria-current="page">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container">
@@ -22,15 +24,15 @@
     <h1>Explore courses</h1>
     <p class="muted">Choose a subject to open its learning workspace.</p>
     <section class="panel filters">
-        <label for="search">Search courses</label>
-        <input id="search" type="search" placeholder="Search by subject...">
-        <label for="category">Category</label>
-        <select id="category"><option value="all">All categories</option><option>Development</option><option>Data Science</option><option>Infrastructure</option></select>
+        <div><label for="search">Search courses</label>
+        <input id="search" type="search" placeholder="Search by subject..."></div>
+        <div><label for="category">Category</label>
+        <select id="category"><option value="all">All categories</option><option>Development</option><option>Data Science</option><option>Infrastructure</option></select></div>
     </section>
     <p id="resultCount" class="muted" aria-live="polite"></p>
     <section id="courseList" aria-label="Available courses"></section>
 </main>
-<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><div><strong>Nama</strong><br><small>Learn with purpose. Study at your own pace.</small></div><div class="footer-links"><a href="courses.html">Courses</a><a href="library.html">Resources</a><a href="pomodoro.html">Focus</a></div><small>Web Programming course project</small></div></footer>
 <script src="js/storage.js"></script>
 <script src="js/main.js"></script>
 <script src="js/data.js"></script>

@@ -6,6 +6,8 @@
 <title>Resource library | Nama</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/library.css">
+    <link rel="icon" type="image/webp" href="assets/images/nama-logo.webp">
+    <link rel="stylesheet" href="css/polish.css">
 </head>
 <body>
 <header class="site-header">
@@ -14,11 +16,11 @@
             <img class="logo-light" src="assets/images/nama-logo.webp" alt="Nama" width="112" height="48">
             <img class="logo-dark" src="assets/images/nama-logo-dark.webp" alt="Nama" width="112" height="48">
         </a>
-        <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="quiz.html">Quizzes</a><a href="pomodoro.html">Focus timer</a><a href="library.html" aria-current="page">Library</a><a href="login.html" id="accountNav">Account</a><button id="themeButton" class="secondary" type="button">Dark mode</button></nav>
     </div>
 </header>
 <main class="container"><p class="eyebrow">LEARNING MATERIALS</p><h1>Resource library</h1><p class="muted">Explore lesson PDFs and educational videos in one place.</p><section class="panel library-filters"><div><label for="resourceSearch">Search resources</label><input id="resourceSearch" type="search" placeholder="Search title, course or creator"></div><div><label for="resourceCourse">Course</label><select id="resourceCourse"><option value="all">All courses</option></select></div><div><label for="resourceType">Resource type</label><select id="resourceType"><option value="all">All resources</option><option value="pdf">PDF notes</option><option value="video">YouTube video</option></select></div><label class="saved-filter"><input id="savedOnly" type="checkbox"> Saved only</label></section><p id="resourceCount" class="muted" role="status"></p><section id="resourceList" class="resource-grid" aria-label="Resources"></section><section id="resourcePreview" class="panel" hidden><div class="preview-head"><h2 id="previewTitle">Resource preview</h2><button id="closePreview" class="secondary" type="button">Close</button></div><a id="resourceOpen" target="_blank" rel="noopener">Open in new tab</a><embed id="resourcePDF" type="application/pdf" width="100%" height="600" hidden title="PDF preview"><iframe id="resourceVideo" title="Video preview" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe></section><p class="muted small">PDFs are original demonstration notes. Video availability depends on YouTube and its embedding permissions.</p></main>
-<footer class="site-footer"><div class="container">Nama &middot; Learn with purpose. <span>HTML / CSS / JavaScript</span></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><div><strong>Nama</strong><br><small>Learn with purpose. Study at your own pace.</small></div><div class="footer-links"><a href="courses.html">Courses</a><a href="library.html">Resources</a><a href="pomodoro.html">Focus</a></div><small>Web Programming course project</small></div></footer>
 <script src="js/storage.js"></script>
 <script src="js/main.js"></script>
 <script src="js/data.js"></script>
